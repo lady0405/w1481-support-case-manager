@@ -75,14 +75,13 @@ Así lo ve el usuario en Tempo:
 
 ![Configuración de views](img/04-views.jpg)
 
-El encabezado muestra el `title` del caso, con las vistas por defecto **News** y **Related Actions** activas.
+Por ahora el caso usa las vistas por defecto **News** y **Related Actions**. La vista **Summary** con la interfaz `W1481_SCM_CaseSummary` está en los próximos pasos.
 
 ## Seguridad
 
-![Record-level security](img/06-record-level-security.jpg)
-
 - **Seguridad del objeto:** los permisos se dan a grupos (W1481 Administrators y W1481 Users), nunca a usuarios sueltos.
 - **Record-level security:** pendiente. Ver la siguiente sección.
+- **Acciones:** todavía no hay record actions ni related actions configuradas.
 
 ## Próximos pasos
 
@@ -92,5 +91,3 @@ El encabezado muestra el `title` del caso, con las vistas por defecto **News** y
 | Related action **Update Case** | User Experience → Actions | Related action |
 | Summary view con la interfaz `W1481_SCM_CaseSummary` | User Experience → Views | Record views |
 | Regla: cada agente ve los casos que creó; los supervisores ven todos | Security → Record-Level Security | Record-level security |
-
-![Actions, todavía sin configurar](img/05-actions.jpg)
