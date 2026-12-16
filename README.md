@@ -6,6 +6,8 @@ La construí en Appian Community Edition para practicar para la certificación *
 
 > Appian Community Edition no permite exportar aplicaciones, así que este repositorio documenta la app con capturas, la descripción de cada objeto y las decisiones de diseño.
 
+![Lista de casos en Tempo con búsqueda y filtros por cliente y prioridad](docs/img/07-record-list-tempo.jpg)
+
 ## Qué hace
 
 1. Un agente registra un caso nuevo con un formulario.
@@ -42,7 +44,8 @@ La construí en Appian Community Edition para practicar para la certificación *
 | --- | --- |
 | Records y data persistence | [1. Record types](docs/01-record-types.md) |
 | Process models | Próximamente |
-| Interfaces y expression rules | Próximamente |
+| Expression rules y constantes | [2. Reglas de prioridad y SLA](docs/02-expression-rules.md) |
+| Interfaces | Próximamente |
 | Site y experiencia de usuario | Próximamente |
 
 ## Estado
